@@ -11,3 +11,5 @@ Grappling hook, lockpicks, fake id/costumes.
 Other items could be used opportunistically, like cups, coins, or electrical rewiring gear. Banana peels, hell, throwing a toaster in a mark's bath...as much as possible should be possible without cluttering the experience.
 
 Player's held item quantity, however, should be limited to avoid exploitation of how many options will be available. This is not to say a player cannot change strategy part way when a plan falls through, but they'll have to keep contingency plans in mind. Perhaps leveling could increase this maximum too, however. 
+
+The electronics an agent operates rather than carries — doors, lights, cameras — live under [Devices](Devices).

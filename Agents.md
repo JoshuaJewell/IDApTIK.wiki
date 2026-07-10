@@ -31,13 +31,4 @@ Breacher - Frontal assault
 
 # Multiplayer
 
-Multiplayer will allow for cooperative gameplay, where two (maybe more) players will have the advantage of using their skills and playstyles to work together. These two players are expected to experience completely different gameplay (what I dub asymmetric cooperative), where a hacker would be playing _Uplink_ while a breacher would be playing _Doorkickers: Action Squad_...in principle. This is similar to different roles in _Barotrauma_, where proficiency in one area does not prevent attempt in any other area.
-
-A similar suggestion is that of asymmetric PVP, with missions that may look as follows: <br />
-Infiltrator vs Security <br />
-Prisoner (escape) vs Hitman (vs Security?) <br />
-Courier vs Interceptor <br />
-Rescuer vs Kidnapper <br />
-Heist vs Response
-
-With decent enough AI, a cooperative team could work together against these groups, etc, even supposing we choose not to have players on each side of these missions (balancing would probably be very challenging).
+Each class is built to support a different playstyle in cooperative play — the _asymmetric cooperative_ model, where players in the same run experience largely different games. That model, and the mission scenarios it enables (cooperative and asymmetric PVP), are covered on the [Missions](Missions) page.
